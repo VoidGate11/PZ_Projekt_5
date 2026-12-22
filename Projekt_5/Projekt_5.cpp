@@ -61,6 +61,16 @@ double compute_pi_parallel(unsigned long long steps, unsigned int num_threads) {
     return total_sum * h;
 }
 
+/**
+ * @brief Punkt wejscia programu.
+ *
+ * Obsluguje tryb wsadowy (argumenty wiersza polecen) oraz tryb interaktywny,
+ * waliduje parametry, mierzy czas pracy funkcji compute_pi_parallel() i wypisuje wynik.
+ *
+ * @param argc Liczba argumentow wiersza polecen.
+ * @param argv Tablica argumentow: opcjonalnie `<liczba_podzialow> <liczba_watkow>`.
+ * @return Kod wyjscia (`0` przy sukcesie, `1` przy bledzie wejscia).
+ */
 int main(int argc, char* argv[]) {
     unsigned long long steps = 0;
     unsigned int num_threads = 0;

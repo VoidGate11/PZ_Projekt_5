@@ -1,0 +1,72 @@
+\doxysection{Projekt\+\_\+5/\+\+Projekt\+\_\+5.cpp File Reference}
+\hypertarget{_projekt__5_8cpp}{}\label{_projekt__5_8cpp}\index{Projekt\_5/Projekt\_5.cpp@{Projekt\_5/Projekt\_5.cpp}}
+
+
+Wielowatkowe obliczanie liczby PI metoda calkowania numerycznego.  
+
+
+{\ttfamily \+\#include $<$chrono$>$}\newline
+{\ttfamily \+\#include $<$iomanip$>$}\newline
+{\ttfamily \+\#include $<$iostream$>$}\newline
+{\ttfamily \+\#include $<$string$>$}\newline
+{\ttfamily \+\#include $<$thread$>$}\newline
+{\ttfamily \+\#include $<$vector$>$}\newline
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+double \doxymbox{\hyperlink{_projekt__5_8cpp_ae5915f392cd94141153d6d5e3971dd80}{compute\+\_\+pi\+\_\+parallel}} (unsigned long long steps, unsigned int num\+\_\+threads)
+\begin{DoxyCompactList}\small\item\em Oblicza przyblizona wartosc liczby PI z uzyciem watkow i wyrazen lambda. \end{DoxyCompactList}\item 
+int \doxymbox{\hyperlink{_projekt__5_8cpp_a0ddf1224851353fc92bfbff6f499fa97}{main}} (int argc, char \texorpdfstring{$\ast$}{*}argv\+[$\,$]\+)
+\begin{DoxyCompactList}\small\item\em Punkt wejscia programu. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Wielowatkowe obliczanie liczby PI metoda calkowania numerycznego. 
+
+Calka oznaczona: integral\+\_\+0\texorpdfstring{$^\wedge$}{\string^}1 4 / (1 + x\texorpdfstring{$^\wedge$}{\string^}2) dx = PI Metoda: prostokatow z punktem srodkowym (midpoint rule). 
+
+\label{_projekt__5_8cpp_doc-func-members}
+\Hypertarget{_projekt__5_8cpp_doc-func-members}
+\doxysubsection{Function Documentation}
+\Hypertarget{_projekt__5_8cpp_ae5915f392cd94141153d6d5e3971dd80}\index{Projekt\_5.cpp@{Projekt\_5.cpp}!compute\_pi\_parallel@{compute\_pi\_parallel}}
+\index{compute\_pi\_parallel@{compute\_pi\_parallel}!Projekt\_5.cpp@{Projekt\_5.cpp}}
+\doxysubsubsection{\texorpdfstring{compute\_pi\_parallel()}{compute\_pi\_parallel()}}
+{\footnotesize\ttfamily \label{_projekt__5_8cpp_ae5915f392cd94141153d6d5e3971dd80} 
+double compute\+\_\+pi\+\_\+parallel (\begin{DoxyParamCaption}\item[{unsigned long long}]{steps}{, }\item[{unsigned int}]{num\+\_\+threads}{}\end{DoxyParamCaption})}
+
+
+
+Oblicza przyblizona wartosc liczby PI z uzyciem watkow i wyrazen lambda. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em steps} & Liczba podprzedzialow calkowania na przedziale \+[0, 1]. \\
+\hline
+{\em num\+\_\+threads} & Liczba watkow roboczych. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Przyblizona wartosc liczby PI. 
+\end{DoxyReturn}
+\Hypertarget{_projekt__5_8cpp_a0ddf1224851353fc92bfbff6f499fa97}\index{Projekt\_5.cpp@{Projekt\_5.cpp}!main@{main}}
+\index{main@{main}!Projekt\_5.cpp@{Projekt\_5.cpp}}
+\doxysubsubsection{\texorpdfstring{main()}{main()}}
+{\footnotesize\ttfamily \label{_projekt__5_8cpp_a0ddf1224851353fc92bfbff6f499fa97} 
+int main (\begin{DoxyParamCaption}\item[{int}]{argc}{, }\item[{char \texorpdfstring{$\ast$}{*}}]{argv}{\+[$\,$]}\end{DoxyParamCaption})}
+
+
+
+Punkt wejscia programu. 
+
+Obsluguje tryb wsadowy (argumenty wiersza polecen) oraz tryb interaktywny, waliduje parametry, mierzy czas pracy funkcji \doxylink{_projekt__5_8cpp_ae5915f392cd94141153d6d5e3971dd80}{compute\+\_\+pi\+\_\+parallel()} i wypisuje wynik.
+
+
+\begin{DoxyParams}{Parameters}
+{\em argc} & Liczba argumentow wiersza polecen. \\
+\hline
+{\em argv} & Tablica argumentow: opcjonalnie {\ttfamily \texorpdfstring{$<$}{<}liczba\+\_\+podzialow\texorpdfstring{$>$}{>} \texorpdfstring{$<$}{<}liczba\+\_\+watkow\texorpdfstring{$>$}{>}}. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Kod wyjscia ({\ttfamily 0} przy sukcesie, {\ttfamily 1} przy bledzie wejscia). 
+\end{DoxyReturn}
